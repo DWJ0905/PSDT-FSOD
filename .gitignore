@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Checkpoints, predictions & logs
+*.pth
+*.pt
+*.pkl
+*.ckpt
+*.onnx
+*.log
+*.jsonl
+work_dirs/
+outputs/
+checkpoints/
+
+# Datasets & temp files
+data/
+datasets/
+*.zip
+*.tar
+*.tar.gz
+.DS_Store
+Thumbs.db
