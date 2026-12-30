@@ -34,13 +34,13 @@ Few-shot object detection in remote sensing imagery (RS-FSOD) suffers from a cou
 | SAE-FSDet (Host Baseline) | 19.22 | 21.35 | 24.71 | 29.28 | 23.64 |
 | **PSDT (Ours)** | **29.41** | **33.39** | **37.29** | **40.87** | **35.24** (`+11.60`) |
 
-### 2. NWPU VHR-10.v2 (2 Splits × 4 Shots × 3 Seeds, Novel mAP50, %)
+### 2. NWPU VHR-10.v2 (2 Splits × 4 Shots, Novel mAP50, %)
 
 | Split | Metric | 3-shot | 5-shot | 10-shot | 20-shot | **Avg.** |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| Split 1 | VOC-07 | 71.95 ± 1.50 | 70.06 ± 1.70 | 81.30 ± 0.96 | 83.42 ± 1.28 | **76.68** |
-| Split 2 | VOC-07 | 66.01 ± 3.37 | 73.63 ± 1.15 | 74.89 ± 0.51 | 82.43 ± 0.48 | **74.24** |
-| **Overall (24 runs)** | **VOC-07 / VOC-12** | **68.98 / 70.59** | **71.85 / 73.48** | **78.10 / 80.45** | **82.93 / 85.79** | **75.46 / 77.58** |
+| Split 1 | VOC-07 | 71.95 | 70.06 | 81.30 | 83.42 | **76.68** |
+| Split 2 | VOC-07 | 66.01 | 73.63 | 74.89 | 82.43 | **74.24** |
+| **Overall** | **VOC-07 / VOC-12** | **68.98 / 70.59** | **71.85 / 73.48** | **78.10 / 80.45** | **82.93 / 85.79** | **75.46 / 77.58** |
 
 ### 3. Cross-Detector Generalization (DIOR Split 2, Novel mAP50, %)
 
