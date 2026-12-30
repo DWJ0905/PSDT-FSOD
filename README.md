@@ -1,7 +1,6 @@
 # PSDT: Prior-Guided Semantic Distillation and Dual-Space Transformation for Few-Shot Object Detection in Remote Sensing Imagery
 
 [![Status](https://img.shields.io/badge/Status-Under%20Review-blue)](#)
-[![Venue](https://img.shields.io/badge/Venue-IEEE%20TGRS-informational)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Inference Overhead](https://img.shields.io/badge/Test--Time%20VLM%20Overhead-0.00%20ms-brightgreen)](#)
 
@@ -67,9 +66,8 @@ Few-shot object detection in remote sensing imagery (RS-FSOD) suffers from a cou
 If you find this work helpful in your research, please consider starring this repository. The formal BibTeX entry will be updated upon publication:
 
 ```bibtex
-@article{psdt2026tgrs,
+@article{psdt2026,
   title   = {PSDT: Prior-Guided Semantic Distillation and Dual-Space Transformation for Few-Shot Object Detection in Remote Sensing Imagery},
-  journal = {IEEE Transactions on Geoscience and Remote Sensing},
   year    = {2026},
   note    = {Under Review}
 }
