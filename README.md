@@ -6,8 +6,6 @@
 
 Official repository for **"PSDT: Prior-Guided Semantic Distillation and Dual-Space Transformation for Few-Shot Object Detection in Remote Sensing Imagery"**.
 
-> **Release Notice:** This manuscript is currently under review. To maintain reproducibility and transparency while protecting review integrity, the complete training/evaluation codebase, pretrained checkpoints, and corrected DIOR Split 2 benchmark annotations will be released in full upon paper acceptance.
-
 ---
 
 ## Framework Overview
